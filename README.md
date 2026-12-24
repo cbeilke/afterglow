@@ -20,10 +20,10 @@ This is an alpha version, so expect a few rough edges.
 
 | Your computer | File |
 |---|---|
-| Windows | `Afterglow-a0.8-Setup.exe` |
-| Windows, without installing anything | `Afterglow-a0.8-Portable.exe` |
-| Mac with an Apple chip (M1 or later) | `Afterglow-a0.8-Mac-arm64.zip` |
-| Mac with an Intel chip | `Afterglow-a0.8-Mac-x64.zip` |
+| Windows | `Afterglow-a0.9-Setup.exe` |
+| Windows, without installing anything | `Afterglow-a0.9-Portable.exe` |
+| Mac with an Apple chip (M1 or later) | `Afterglow-a0.9-Mac-arm64.zip` |
+| Mac with an Intel chip | `Afterglow-a0.9-Mac-x64.zip` |
 
 You can ignore `latest.yml` and the source code files that GitHub adds. The app uses `latest.yml` to check for updates.
 
