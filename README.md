@@ -10,7 +10,7 @@ This is an alpha version, so expect a few rough edges.
 
 ## What it does
 
-- 23 effects, from classic bars and oscilloscopes to tunnels, auroras and fireworks
+- 24 effects, from classic bars and oscilloscopes to tunnels, fireworks and a pen that draws pictures in a single line
 - Full screen, or one picture across all your monitors
 - Philips Hue lights that move with the music, in 11 styles
 - Your own color gradients
@@ -20,10 +20,10 @@ This is an alpha version, so expect a few rough edges.
 
 | Your computer | File |
 |---|---|
-| Windows | `Afterglow-a0.7-Setup.exe` |
-| Windows, without installing anything | `Afterglow-a0.7-Portable.exe` |
-| Mac with an Apple chip (M1 or later) | `Afterglow-a0.7-Mac-arm64.zip` |
-| Mac with an Intel chip | `Afterglow-a0.7-Mac-x64.zip` |
+| Windows | `Afterglow-a0.8-Setup.exe` |
+| Windows, without installing anything | `Afterglow-a0.8-Portable.exe` |
+| Mac with an Apple chip (M1 or later) | `Afterglow-a0.8-Mac-arm64.zip` |
+| Mac with an Intel chip | `Afterglow-a0.8-Mac-x64.zip` |
 
 You can ignore `latest.yml` and the source code files that GitHub adds. The app uses `latest.yml` to check for updates.
 
