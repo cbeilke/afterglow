@@ -10,7 +10,7 @@ This is an alpha version, so expect a few rough edges.
 
 ## What it does
 
-- 28 effects, from classic bars and oscilloscopes to a flight through a glowing nebula, an endless Mandelbrot zoom, a bouncing logo that hits the walls on the beat, and a puppy and kitten who dance
+- 29 effects, from classic bars and an oscilloscope that draws moving pictures to a concert crowd waving phone lights, a flight through a glowing nebula, an endless Mandelbrot zoom, a bouncing logo that hits the walls on the beat, and a puppy and kitten who dance
 - Full screen, or one picture across all your monitors
 - Philips Hue lights that move with the music, in 11 styles
 - Your own color gradients
@@ -20,10 +20,10 @@ This is an alpha version, so expect a few rough edges.
 
 | Your computer | File |
 |---|---|
-| Windows | `Afterglow-a0.12-Setup.exe` |
-| Windows, without installing anything | `Afterglow-a0.12-Portable.exe` |
-| Mac with an Apple chip (M1 or later) | `Afterglow-a0.12-Mac-arm64.zip` |
-| Mac with an Intel chip | `Afterglow-a0.12-Mac-x64.zip` |
+| Windows | `Afterglow-a0.13-Setup.exe` |
+| Windows, without installing anything | `Afterglow-a0.13-Portable.exe` |
+| Mac with an Apple chip (M1 or later) | `Afterglow-a0.13-Mac-arm64.zip` |
+| Mac with an Intel chip | `Afterglow-a0.13-Mac-x64.zip` |
 
 You can ignore `latest.yml` and the source code files that GitHub adds. The app uses `latest.yml` to check for updates.
 
